@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#ff69b4">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect fill='%23ff69b4' width='180' height='180' rx='30'/%3E%3Cellipse cx='90' cy='90' rx='65' ry='55' fill='%23fff'/%3E%3Ccircle cx='65' cy='80' r='11' fill='%23000'/%3E%3Ccircle cx='115' cy='80' r='11' fill='%23000'/%3E%3Cellipse cx='90' cy='95' rx='7' ry='4' fill='%23ffb6c1'/%3E%3Cellipse cx='45' cy='60' rx='20' ry='14' fill='%23fff' stroke='%23ff69b4' stroke-width='3'/%3E%3Cellipse cx='135' cy='60' rx='20' ry='14' fill='%23fff' stroke='%23ff69b4' stroke-width='3'/%3E%3Ccircle cx='45' cy='54' r='5' fill='%23ff69b4'/%3E%3Ccircle cx='135' cy='54' r='5' fill='%23ff69b4'/%3E%3C/svg%3E">
+    <title>Hello Kitty 主题网站</title>
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAA7AAAAOwBeShxvQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAKKSURBVFiF7ZdNaBNBGIafnU02SZNqTNqqVrT1oFWqFQVBPAiCBy+KJ4reakFE8OrBo4gHEUE8eFAPRQQPRBBBEBFBqKJVW9vWNk2TZrO7Mw8hTRI3m7ibFFF+8MLCwjDf/M+8NzsLAOH/xLgFLAAXgMvAOnAPuAt8Aq4CncAocN8x7BqwCNwBvgLXgJvAArDXOe4e8DfwDLgG3ALOAx3AOeecL4C/gQfAeeAKsB+4CexwzrkMfAb+BR4BF4BLwAHgrHPOR+AL8C/wLXALOAOcB/YALcBnnOPPA1+Bn4Ef5z5wCTgLHAQOO8f8C3wD/gb+Osc8AC4A+4GDzjmfgK/AH+CXc8wD4AJwANjvHHMZ+AX8dI75F7gAnAD2O8dcAH4D351j/gMuASeBfc4xF4HfwHfnmP+AS8BpYK9zzAXgN/DNOeZf4DJwBtjrHHMB+A38cI75F7gMnAX2OMdcAH4BP5xj/gEuA+eAPc4xF4DfwE/nmL+By8A5YI9zzAXgN/DDOebv4DJwHtjrHHMB+A38cI75G7gMnAf2OMdcAH4DP51j/gYuA+eBvc4xF4DfwC/nmL+By8B5YK9zzAXgN/DTOeZv4DJwAdjrHHMB+A38dI75C/gJnAcOOsecB34Cv5xj/gYuAxeAvc4xF4DfwC/nmL+By8AlYK9zzAXgN/DTOeZv4DJwEdjrHHMB+A38dI75C/gJnAcOOsecB34Cv5xj/gYuA5eAvc4xF4DfwC/nmL+By8BlYK9zzAXgN/DTOeZv4DJwCVgL7AXOA3+AX84xfwOXgcvAXueYC8Bv4JfzzF/AZeAysBfYDewH/gK/nGP+Bi4Dl4G9zjEXgN/AL+eYv4HLwGVgL7Af+Av8co75G7gMXAb2OsdcAH4Dv5xj/gYuA5eBvcB+4C/wyznmL+AacMk55i/gN/AX+OUSfwMbgK3AXuAP8Ns55k/gGnDJOeYv4A/w1znmT+Af4Aqwxzn8ArAV+AD8cY75A7gGXAL2Osf8BfwB/jrH/AFcAy4Be51j/gL+AH+dY34HrgGXgL3OMX8Bf4C/zjG/A9eAS8Be55i/gD/AX+eY34FrwCVgr3PMX8Af4K9zzO/ANeASsBc47BzzB/AL+Osc8xtwDbgE7HWOSc55/wJ/ANeAS85xfwC/gL/OMb8B14BLwF7nmOT/D/gH/I9q4l2m3lEAAAAASUVORK5CYII=">
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-light: #ffb6c1;
+            --pink-medium: #ffc0cb;
+            --pink-hot: #ff69b4;
+            --pink-dark: #ff1493;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            touch-action: manipulation;
+        }
+
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            background: linear-gradient(135deg, var(--pink-light) 0%, var(--pink-medium) 50%, var(--pink-hot) 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px;
+            padding-bottom: 100px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 15px;
+            background: rgba(255, 255, 255, 0.35);
+            border-radius: 25px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 3px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 10px 40px rgba(255, 105, 180, 0.35);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { transform: translate(-10%, -10%); }
+            50% { transform: translate(10%, 10%); }
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            color: var(--white);
+            text-shadow: 3px 3px 0 var(--pink-hot), 5px 5px 0 var(--pink-dark);
+            margin-bottom: 8px;
+            animation: bounce 2s infinite;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-13px); }
+        }
+
+        .subtitle {
+            font-size: clamp(1rem, 4vw, 1.5rem);
+            color: var(--white);
+            text-shadow: 2px 2px 0 var(--pink-dark);
+            position: relative;
+            z-index: 1;
+        }
+
+        .hello-kitty-img {
+            width: 180px;
+            height: 111px;
+            aspect-ratio: 1.618;
+            margin: 25px auto;
+            display: block;
+            animation: wiggle 3s infinite ease-in-out;
+            position: relative;
+            z-index: 1;
+            border-radius: 8px;
+            background: linear-gradient(145deg, rgba(255,255,255,0.65), rgba(255,182,193,0.45));
+            padding: 13px;
+            border: 5px solid var(--white);
+            box-shadow: 
+                0 12px 42px rgba(255,105,180,0.5),
+                0 0 30px rgba(255,182,193,0.35),
+                inset 0 0 25px rgba(255,255,255,0.6);
+            object-fit: contain;
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-4deg) scale(1); }
+            50% { transform: rotate(4deg) scale(1.062); }
+        }
+
+        .nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 25px;
+            position: sticky;
+            top: 12px;
+            z-index: 100;
+        }
+
+        .nav-btn {
+            padding: 14px 28px;
+            font-size: clamp(0.95rem, 3vw, 1.15rem);
+            font-family: inherit;
+            background: linear-gradient(145deg, #ffffff, #fff5f7);
+            border: 3px solid var(--pink-hot);
+            border-radius: 50px;
+            color: var(--pink-dark);
+            cursor: pointer;
+            transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 6px 25px rgba(255, 105, 180, 0.35);
+            touch-action: manipulation;
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255,105,180,0.3);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.4s ease, height 0.4s ease;
+        }
+
+        .nav-btn:active::after {
+            width: 200px;
+            height: 200px;
+        }
+
+        .nav-btn:active {
+            transform: scale(0.95);
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background: var(--pink-hot);
+            color: var(--white);
+            transform: scale(1.08) rotate(-2deg);
+            box-shadow: 0 8px 25px rgba(255, 105, 180, 0.5);
+        }
+
+        .content {
+            background: linear-gradient(165deg, #ffffff 0%, #fff5f7 50%, #ffeef2 100%);
+            border-radius: 30px;
+            padding: clamp(20px, 5vw, 45px);
+            margin-bottom: 30px;
+            border: 4px solid var(--pink-hot);
+            box-shadow: 
+                0 15px 50px rgba(255, 105, 180, 0.35),
+                inset 0 1px 0 rgba(255,255,255,0.8);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .content::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,182,193,0.15) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: var(--pink-dark);
+            font-size: clamp(1.5rem, 5vw, 2.5rem);
+            margin-bottom: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        h2::before, h2::after {
+            content: '🎀';
+            margin: 0 10px;
+            font-size: 0.8em;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .gallery-item {
+            background: linear-gradient(145deg, #ffffff, #fff5f7);
+            border-radius: 25px;
+            padding: 18px;
+            text-align: center;
+            border: 4px solid var(--pink-light);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gallery-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255,105,180,0.15), rgba(255,182,193,0.25));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        .gallery-item:active {
+            transform: scale(0.95);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-12px) rotate(3deg);
+            box-shadow: 0 20px 45px rgba(255, 105, 180, 0.5);
+            border-color: var(--pink-hot);
+        }
+
+        .gallery-item:hover::before {
+            opacity: 1;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            aspect-ratio: 1;
+            border-radius: 20px;
+            border: 5px solid var(--white);
+            object-fit: cover;
+            background: var(--white);
+            box-shadow: 0 6px 20px rgba(255, 105, 180, 0.25);
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+            border-color: var(--pink-hot);
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.4);
+        }
+
+        .gallery-item p {
+            margin-top: 15px;
+            color: var(--pink-dark);
+            font-weight: 700;
+            font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+            text-shadow: 1px 1px 0 rgba(255,255,255,0.8);
+        }
+
+        @media (max-width: 600px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .feature {
+            background: linear-gradient(135deg, var(--pink-light), var(--pink-medium));
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            color: var(--white);
+            border: 3px solid var(--white);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .feature:active {
+            transform: scale(0.95);
+        }
+
+        .feature:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.4);
+        }
+
+        .feature-icon {
+            font-size: clamp(2rem, 6vw, 3rem);
+            margin-bottom: 10px;
+        }
+
+        .feature h3 {
+            font-size: clamp(1rem, 3vw, 1.4rem);
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 0 var(--pink-dark);
+        }
+
+        .feature p {
+            font-size: clamp(0.8rem, 2vw, 0.95rem);
+            opacity: 0.95;
+        }
+
+        .message-box {
+            background: linear-gradient(135deg, #fff0f5, #ffe4e1);
+            padding: clamp(15px, 4vw, 30px);
+            border-radius: 20px;
+            margin: 15px 0;
+            border: 3px dashed var(--pink-hot);
+        }
+
+        .message-box input, .message-box textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid var(--pink-light);
+            border-radius: 15px;
+            font-family: inherit;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            background: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        .message-box input:focus, .message-box textarea:focus {
+            outline: none;
+            border-color: var(--pink-hot);
+            box-shadow: 0 0 15px rgba(255, 105, 180, 0.3);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            font-size: clamp(1rem, 3vw, 1.2rem);
+            font-family: inherit;
+            background: linear-gradient(135deg, var(--pink-hot), var(--pink-dark));
+            border: none;
+            border-radius: 50px;
+            color: var(--white);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(255, 105, 180, 0.4);
+            touch-action: manipulation;
+        }
+
+        .submit-btn:active {
+            transform: scale(0.97);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.6);
+        }
+
+        .friends-section {
+            margin-top: 30px;
+        }
+
+        .friends-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .friend-card {
+            background: linear-gradient(145deg, #ffffff, #fff5f7);
+            border-radius: 20px;
+            padding: 20px 15px;
+            text-align: center;
+            border: 3px solid var(--pink-light);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .friend-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255,105,180,0.1), rgba(255,182,193,0.2));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .friend-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: var(--pink-hot);
+            box-shadow: 0 20px 40px rgba(255,105,180,0.35);
+        }
+
+        .friend-card:hover::before {
+            opacity: 1;
+        }
+
+        .friend-card:active {
+            transform: scale(0.98);
+        }
+
+        .friend-card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 12px;
+            object-fit: cover;
+            border: 4px solid var(--white);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            transition: all 0.4s ease;
+            background: var(--pink-light);
+        }
+
+        .friend-card:hover img {
+            transform: rotate(5deg) scale(1.1);
+            box-shadow: 0 10px 30px rgba(255,105,180,0.4);
+            border-color: var(--pink-hot);
+        }
+
+        .friend-card .name-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--pink-hot), var(--pink-dark));
+            color: var(--white);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+            box-shadow: 0 3px 10px rgba(255,105,180,0.3);
+        }
+
+        .friend-card h4 {
+            color: var(--pink-dark);
+            font-size: 1rem;
+            font-weight: 700;
+            margin: 0;
+            text-shadow: 1px 1px 0 rgba(255,255,255,0.8);
+        }
+
+        .photo-wall {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .photo-item {
+            aspect-ratio: 1;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 5px solid var(--white);
+            box-shadow: 0 8px 25px rgba(255, 105, 180, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: linear-gradient(135deg, var(--pink-light), var(--pink-medium));
+            cursor: pointer;
+            position: relative;
+        }
+
+        .photo-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.3), transparent);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .photo-item:active {
+            transform: scale(0.95);
+        }
+
+        .photo-item:hover {
+            transform: translateY(-8px) rotate(2deg) scale(1.02);
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.5);
+            border-color: var(--pink-hot);
+        }
+
+        .photo-item:hover img {
+            transform: scale(1.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: var(--white);
+            font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+            text-shadow: 2px 2px 0 var(--pink-dark);
+        }
+
+        .hearts, .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            animation: fall linear infinite;
+            opacity: 0.7;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-100px) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.7; }
+            90% { opacity: 0.7; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+
+        .star {
+            position: absolute;
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            animation: sparkle 2s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0.3; transform: scale(0.8); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        .floating-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--pink-hot), var(--pink-dark));
+            border: 3px solid var(--white);
+            box-shadow: 0 5px 25px rgba(255, 105, 180, 0.5);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .floating-btn:active {
+            transform: scale(0.9);
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .bottom-nav {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 10px 5px;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .bottom-nav-items {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .bottom-nav-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 8px 15px;
+            background: none;
+            border: none;
+            color: var(--pink-dark);
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .bottom-nav-btn span {
+            font-size: 1.5rem;
+            margin-bottom: 3px;
+        }
+
+        .bottom-nav-btn.active {
+            color: var(--pink-hot);
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+                padding-bottom: 80px;
+            }
+
+            .nav {
+                display: none;
+            }
+
+            .bottom-nav {
+                display: block;
+            }
+
+            header {
+                padding: 20px 10px;
+                margin-bottom: 15px;
+            }
+
+            .photo-wall {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 769px) {
+            .bottom-nav {
+                display: none;
+            }
+        }
+
+        .toast {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100px);
+            background: var(--white);
+            color: var(--pink-dark);
+            padding: 15px 30px;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.4);
+            z-index: 2000;
+            transition: transform 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            border: 2px solid var(--pink-hot);
+            font-weight: bold;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--pink-light) 0%, var(--pink-hot) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.6s ease;
+        }
+
+        .loading::before {
+            content: '';
+            position: absolute;
+            width: 377px;
+            height: 377px;
+            border-radius: 50%;
+            border: 3px solid rgba(255,255,255,0.25);
+            animation: loadingRing 2.618s ease-in-out infinite;
+        }
+
+        .loading::after {
+            content: '';
+            position: absolute;
+            width: 434px;
+            height: 434px;
+            border-radius: 50%;
+            border: 2px solid rgba(255,255,255,0.15);
+            animation: loadingRing 2.618s ease-in-out infinite reverse;
+            animation-delay: 1.309s;
+        }
+
+        @keyframes loadingRing {
+            0%, 100% { transform: scale(0.6); opacity: 0; }
+            50% { transform: scale(1); opacity: 1; }
+        }
+
+        .loading.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loading img {
+            width: 180px;
+            height: 111px;
+            aspect-ratio: 1.618;
+            border-radius: 8px;
+            border: 5px solid var(--white);
+            box-shadow: 
+                0 12px 45px rgba(255,105,180,0.55),
+                0 0 70px rgba(255,182,193,0.45);
+            animation: bounce 1s ease-in-out infinite;
+            object-fit: contain;
+        }
+
+        .loading p {
+            color: var(--white);
+            font-size: 1.618rem;
+            margin-top: 26px;
+            text-shadow: 2px 2px 0 var(--pink-dark);
+            font-weight: 600;
+            letter-spacing: 2.618px;
+        }
+
+        @keyframes loading {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.0618); }
+        }
+    </style>
+</head>
+<body>
+    <div class="loading" id="loading">
+        <img src="picture/Hello kitty1.jfif" alt="Loading">
+        <p>Loading... 🎀</p>
+    </div>
+
+    <div class="hearts" id="hearts"></div>
+    <div class="stars" id="stars"></div>
+    <div class="toast" id="toast"></div>
+
+    <div class="container">
+        <header>
+            <h1>Hello Kitty 🐱</h1>
+            <p class="subtitle">Welcome to the Magical World</p>
+            <img class="hello-kitty-img" src="picture/Hello kitty1.jfif" alt="Hello Kitty">
+        </header>
+
+        <nav class="nav">
+            <button class="nav-btn active" onclick="showSection('home', this)">🏠 首页</button>
+            <button class="nav-btn" onclick="showSection('about', this)">💖 关于</button>
+            <button class="nav-btn" onclick="showSection('gallery', this)">📸 画廊</button>
+            <button class="nav-btn" onclick="showSection('friends', this)">👯 朋友</button>
+            <button class="nav-btn" onclick="showSection('contact', this)">💌 留言</button>
+        </nav>
+
+        <div class="content">
+            <section id="home" class="section active">
+                <h2>欢迎来到 Hello Kitty 的世界</h2>
+                <div class="features">
+                    <div class="feature" onclick="showToast('🎀 最可爱的小猫！')">
+                        <div class="feature-icon">🎀</div>
+                        <h3>可爱</h3>
+                        <p>世界上最可爱</p>
+                    </div>
+                    <div class="feature" onclick="showToast('💕 传递爱与友谊')">
+                        <div class="feature-icon">💕</div>
+                        <h3>友情</h3>
+                        <p>传递爱与友谊</p>
+                    </div>
+                    <div class="feature" onclick="showToast('🌸 粉色甜蜜梦想')">
+                        <div class="feature-icon">🌸</div>
+                        <h3>梦幻</h3>
+                        <p>粉色甜蜜梦想</p>
+                    </div>
+                    <div class="feature" onclick="showToast('✨ 充满奇迹')">
+                        <div class="feature-icon">✨</div>
+                        <h3>魔法</h3>
+                        <p>充满奇迹世界</p>
+                    </div>
+                </div>
+                <div class="photo-wall">
+                    <div class="photo-item"><img src="picture/aaa.jpg" alt="Kitty 1"></div>
+                    <div class="photo-item"><img src="picture/bbb.jpeg" alt="Kitty 2"></div>
+                    <div class="photo-item"><img src="picture/ccc.jpeg" alt="Kitty 3"></div>
+                </div>
+            </section>
+
+            <section id="about" class="section">
+                <h2>关于 Hello Kitty</h2>
+                <div class="message-box">
+                    <p style="font-size: clamp(1rem, 2.5vw, 1.2rem); line-height: 1.8; color: var(--pink-dark);">
+                        <strong>🎀 Hello Kitty</strong> 是日本三丽鸥公司于1974年创造的卡通形象！<br><br>
+                        <strong>全名：</strong>Kitty White（キティ・ホワイト）<br>
+                        <strong>出生地：</strong>英国伦敦<br>
+                        <strong>身高：</strong>5个苹果高<br>
+                        <strong>体重：</strong>3个苹果重<br><br>
+                        她代表着<strong>友情、爱与梦想</strong>，<br>
+                        标志是头顶上的<strong>红色蝴蝶结</strong>🎀<br><br>
+                        让我们一起走进这个充满粉色泡泡的奇妙世界吧！
+                    </p>
+                </div>
+                <div class="features" style="margin-top: 25px;">
+                    <div class="feature">
+                        <div class="feature-icon">🎂</div>
+                        <h3>1974</h3>
+                        <p>诞生年份</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🌍</div>
+                        <h3>全球</h3>
+                        <p>风靡世界</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">⭐</div>
+                        <h3>经典</h3>
+                        <p>永不过时</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="gallery" class="section">
+                <h2>Hello Kitty 画廊</h2>
+                <div class="gallery">
+                    <div class="gallery-item" onclick="showToast('🎀 粉红 Kitty')">
+                        <img src="picture/粉红Kitty.jpeg" alt="Pink">
+                        <p>粉红 Kitty</p>
+                    </div>
+                    <div class="gallery-item" onclick="showToast('💙 蓝色 Kitty')">
+                        <img src="picture/蓝色Kitty.jpeg" alt="Blue">
+                        <p>蓝色 Kitty</p>
+                    </div>
+                    <div class="gallery-item" onclick="showToast('💚 绿色 Kitty')">
+                        <img src="picture/绿色Kitty.jpeg" alt="Green">
+                        <p>绿色 Kitty</p>
+                    </div>
+                    <div class="gallery-item" onclick="showToast('💛 金色 Kitty')">
+                        <img src="picture/金色Kitty.jpeg" alt="Gold">
+                        <p>金色 Kitty</p>
+                    </div>
+                    <div class="gallery-item" onclick="showToast('💜 紫色 Kitty')">
+                        <img src="picture/紫色Kitty.jpg" alt="Purple">
+                        <p>紫色 Kitty</p>
+                    </div>
+                    <div class="gallery-item" onclick="showToast('🖤 酷酷 Kitty')">
+                        <img src="picture/酷酷Kitty.jpg" alt="Black">
+                        <p>酷酷 Kitty</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="friends" class="section">
+                <h2>Hello Kitty 的朋友们</h2>
+                <div class="friends-grid">
+                    <div class="friend-card" onclick="showToast('👤 My Melody - 好朋友')">
+                        <img src="picture/My Melody.jpeg" alt="My Melody">
+                        <span class="name-tag">My Melody</span>
+                        <h4>好朋友</h4>
+                    </div>
+                    <div class="friend-card" onclick="showToast('🎭 Kuromi - 亦敌亦友')">
+                        <img src="picture/Kuromi.webp" alt="Kuromi">
+                        <span class="name-tag">Kuromi</span>
+                        <h4>亦敌亦友</h4>
+                    </div>
+                    <div class="friend-card" onclick="showToast('🐶 Pompompurin - 狗狗朋友')">
+                        <img src="picture/Pompompurin.png" alt="Pompompurin">
+                        <span class="name-tag">Pompompurin</span>
+                        <h4>狗狗朋友</h4>
+                    </div>
+                    <div class="friend-card" onclick="showToast('🐰 Little Twin Stars - 双子星')">
+                        <img src="picture/Kiki & Lala.jpeg" alt="Kiki & Lala">
+                        <span class="name-tag">Kiki & Lala</span>
+                        <h4>双子星</h4>
+                    </div>
+                    <div class="friend-card" onclick="showToast('🎀 Hello Kitty - 主角')">
+                        <img src="picture/Hello Kitty.webp" alt="Hello Kitty">
+                        <span class="name-tag">Hello Kitty</span>
+                        <h4>主角</h4>
+                    </div>
+                    <div class="friend-card" onclick="showToast('🐭 Pochacco - 小狗')">
+                        <img src="picture/pochacco-.jpg" alt="Pochacco">
+                        <span class="name-tag">Pochacco</span>
+                        <h4>小狗</h4>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <h2>留言板</h2>
+                <div class="message-box">
+                    <input type="text" id="nameInput" placeholder="你的名字 💕">
+                    <input type="email" id="emailInput" placeholder="你的邮箱 📧">
+                    <textarea id="messageInput" rows="5" placeholder="写下你想对 Hello Kitty 说的话..."></textarea>
+                    <button class="submit-btn" onclick="submitMessage()">发送消息 ✉️</button>
+                </div>
+                <div id="messages" style="margin-top: 25px;"></div>
+            </section>
+        </div>
+
+        <footer>
+            <p>🎀 Made with Love by Hello Kitty 🎀</p>
+            <p>© 2026 Hello Kitty World. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <nav class="bottom-nav">
+        <div class="bottom-nav-items">
+            <button class="bottom-nav-btn active" onclick="showSection('home', this)">
+                <span>🏠</span>首页
+            </button>
+            <button class="bottom-nav-btn" onclick="showSection('about', this)">
+                <span>💖</span>关于
+            </button>
+            <button class="bottom-nav-btn" onclick="showSection('gallery', this)">
+                <span>📸</span>画廊
+            </button>
+            <button class="bottom-nav-btn" onclick="showSection('friends', this)">
+                <span>👯</span>朋友
+            </button>
+            <button class="bottom-nav-btn" onclick="showSection('contact', this)">
+                <span>💌</span>留言
+            </button>
+        </div>
+    </nav>
+
+    <div class="floating-btn" onclick="scrollToTop()">⬆️</div>
+
+    <script>
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        document.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        document.addEventListener('touchend', e => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            const diff = touchStartX - touchEndX;
+            
+            if (Math.abs(diff) > swipeThreshold) {
+                if (diff > 0) {
+                    const currentBtn = document.querySelector('.nav-btn.active, .bottom-nav-btn.active');
+                    const sections = ['home', 'about', 'gallery', 'friends', 'contact'];
+                    const currentSection = document.querySelector('.section.active').id;
+                    const currentIndex = sections.indexOf(currentSection);
+                    
+                    if (currentIndex < sections.length - 1) {
+                        const nextSection = sections[currentIndex + 1];
+                        showSection(nextSection);
+                        updateNavButtons(nextSection);
+                    }
+                } else {
+                    const sections = ['home', 'about', 'gallery', 'friends', 'contact'];
+                    const currentSection = document.querySelector('.section.active').id;
+                    const currentIndex = sections.indexOf(currentSection);
+                    
+                    if (currentIndex > 0) {
+                        const prevSection = sections[currentIndex - 1];
+                        showSection(prevSection);
+                        updateNavButtons(prevSection);
+                    }
+                }
+            }
+        }
+
+        function showSection(sectionId, btn) {
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+            
+            if (btn) {
+                document.querySelectorAll('.nav-btn, .bottom-nav-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            }
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function updateNavButtons(sectionId) {
+            document.querySelectorAll('.nav-btn, .bottom-nav-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            const desktopBtns = document.querySelectorAll('.nav-btn');
+            const mobileBtns = document.querySelectorAll('.bottom-nav-btn');
+            const sections = ['home', 'about', 'gallery', 'friends', 'contact'];
+            const index = sections.indexOf(sectionId);
+            
+            if (desktopBtns[index]) desktopBtns[index].classList.add('active');
+            if (mobileBtns[index]) mobileBtns[index].classList.add('active');
+        }
+
+        function createHearts() {
+            const heartsContainer = document.getElementById('hearts');
+            const hearts = ['❤️', '💖', '💗', '💕', '💘', '💝', '🎀', '🌸'];
+            for (let i = 0; i < 20; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDuration = (Math.random() * 4 + 5) + 's';
+                heart.style.animationDelay = Math.random() * 8 + 's';
+                heart.style.fontSize = (Math.random() * 1.5 + 1) + 'rem';
+                heartsContainer.appendChild(heart);
+            }
+        }
+
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            const stars = ['⭐', '🌟', '✨', '💫', '🌙'];
+            for (let i = 0; i < 25; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.innerHTML = stars[Math.floor(Math.random() * stars.length)];
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.animationDelay = Math.random() * 3 + 's';
+                star.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                starsContainer.appendChild(star);
+            }
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 2500);
+        }
+
+        function submitMessage() {
+            const name = document.getElementById('nameInput').value;
+            const email = document.getElementById('emailInput').value;
+            const message = document.getElementById('messageInput').value;
+            
+            if (!name || !message) {
+                showToast('⚠️ 请填写名字和留言！');
+                return;
+            }
+            
+            showToast('💕 谢谢你的留言！Hello Kitty 会收到的！🎀');
+            
+            document.getElementById('nameInput').value = '';
+            document.getElementById('emailInput').value = '';
+            document.getElementById('messageInput').value = '';
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loading').classList.add('hidden');
+            }, 1500);
+        });
+
+        createHearts();
+        createStars();
+
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(() => {});
+            });
+        }
+    </script>
+</body>
+</html>
